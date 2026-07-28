@@ -1,0 +1,54 @@
+@media (min-width: 576px) {
+}
+@media (min-width: 768px) {
+  #main-content #recipe-rating #recipe-rating-value {
+    font-size: 1rem;
+  }
+  #main-content #recipe-rating #reviews-count {
+    font-size: 0.875rem;
+  }
+  #main-content #recipe-info {
+    padding: 1.5rem;
+  }
+  #main-content #recipe-info i {
+    font-size: 1.5rem;
+  }
+  #main-content #recipe-info .col-4 > span:first-of-type {
+    font-size: 0.875rem;
+  }
+  #main-content #recipe-info .col-4 > span:last-of-type {
+    font-size: 1rem;
+  }
+  #main-content #time-warning h3 {
+    font-size: 1rem;
+  }
+  #main-content #time-warning p {
+    font-size: 0.875rem;
+  }
+  #main-content #tabs button {
+    font-size: 1rem;
+  }
+  #main-content #recipe-btn {
+    --bs-btn-padding-x: 1.5rem;
+    --bs-btn-padding-y: 0.75rem;
+  }
+}
+
+@media (min-width: 992px) {
+  #main-content .recipe-content {
+    padding: 2.5rem;
+  }
+  #main-content
+    #recipeTabsContent
+    #nutrition-tab
+    .d-flex.justify-content-between
+    > div:last-child {
+    font-size: 1.25rem !important;
+  }
+}
+
+@media (min-width: 1200px) {
+}
+
+@media (min-width: 1400px) {
+}
